@@ -10,6 +10,7 @@ public interface EmployerService {
 
     List<CertificationProgram> getPrograms();
 
-    void deleteProgram(Long id);
+    CertificationProgram updateProgram(Long id, CertificationProgram program);
 
+    void deleteProgram(Long id);
 }

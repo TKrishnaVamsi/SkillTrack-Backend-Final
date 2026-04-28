@@ -20,4 +20,9 @@ public interface CertificateService {
 
     List<Certificate> searchByCategory(String category);
 
+    // New: expiring within 30 days
+    List<Certificate> getExpiringSoon();
+
+    // New: certificates for a specific user
+    List<Certificate> getByUserId(Long userId);
 }
